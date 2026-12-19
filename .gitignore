@@ -1,0 +1,12 @@
+.DS_Store
+/Local.xcconfig
+.build/
+.swiftpm/
+DerivedData/
+build/
+/tmp/
+xcuserdata/
+*.hmap
+*.ipa
+*.dSYM
+*.dSYM.zip

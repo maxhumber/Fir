@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <radialGradient id="white"><stop offset="0" stop-color="#ffffff" stop-opacity="0.48"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient>
+    <radialGradient id="red"><stop offset="0" stop-color="#ff3b30" stop-opacity="0.44"/><stop offset="1" stop-color="#ff3b30" stop-opacity="0"/></radialGradient>
+    <radialGradient id="gold"><stop offset="0" stop-color="#ffc83d" stop-opacity="0.48"/><stop offset="1" stop-color="#ffc83d" stop-opacity="0"/></radialGradient>
+  </defs>
+  <g transform="translate(51.2 51.2) scale(0.9)">
+    <circle cx="512" cy="190" r="160" fill="url(#gold)"/>
+    <circle cx="420.61" cy="385" r="86" fill="url(#red)"/>
+    <circle cx="512" cy="407" r="86" fill="url(#white)"/>
+    <circle cx="603.39" cy="385" r="86" fill="url(#red)"/>
+    <circle cx="328.39" cy="541" r="86" fill="url(#white)"/>
+    <circle cx="418.43" cy="568" r="86" fill="url(#red)"/>
+    <circle cx="512" cy="577" r="86" fill="url(#white)"/>
+    <circle cx="605.57" cy="568" r="86" fill="url(#red)"/>
+    <circle cx="695.61" cy="541" r="86" fill="url(#white)"/>
+    <circle cx="234.72" cy="702" r="86" fill="url(#red)"/>
+    <circle cx="325.34" cy="727" r="86" fill="url(#white)"/>
+    <circle cx="418.13" cy="742" r="86" fill="url(#red)"/>
+    <circle cx="512" cy="747" r="86" fill="url(#white)"/>
+    <circle cx="605.87" cy="742" r="86" fill="url(#red)"/>
+    <circle cx="698.66" cy="727" r="86" fill="url(#white)"/>
+    <circle cx="789.28" cy="702" r="86" fill="url(#red)"/>
+  </g>
+</svg>

@@ -1,0 +1,4 @@
+DEVELOPMENT_TEAM =
+BUNDLE_ID = com.example.fir
+
+#include? "Local.xcconfig"

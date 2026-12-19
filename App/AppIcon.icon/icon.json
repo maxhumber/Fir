@@ -1,0 +1,80 @@
+{
+  "fill": {
+    "linear-gradient": [
+      "srgb:0.07500,0.08000,0.07500,1.00000",
+      "srgb:0.00000,0.00000,0.00000,1.00000"
+    ],
+    "orientation": {
+      "start": {
+        "x": 0.5,
+        "y": 0
+      },
+      "stop": {
+        "x": 0.5,
+        "y": 0.65
+      }
+    }
+  },
+  "groups": [
+    {
+      "layers": [
+        {
+          "blend-mode": "normal",
+          "glass": true,
+          "image-name": "Star.svg",
+          "name": "Star"
+        },
+        {
+          "blend-mode": "normal",
+          "glass": true,
+          "image-name": "Bulbs.svg",
+          "name": "Bulbs"
+        },
+        {
+          "blend-mode": "normal",
+          "glass": false,
+          "image-name": "Glow.svg",
+          "name": "Glow"
+        }
+      ],
+      "shadow": {
+        "kind": "neutral",
+        "opacity": 0
+      },
+      "translucency": {
+        "enabled": false,
+        "value": 0.5
+      }
+    },
+    {
+      "layers": [
+        {
+          "blend-mode": "normal",
+          "glass": false,
+          "image-name": "String.svg",
+          "name": "String"
+        },
+        {
+          "blend-mode": "normal",
+          "glass": false,
+          "image-name": "Tree.svg",
+          "name": "Tree"
+        }
+      ],
+      "shadow": {
+        "kind": "neutral",
+        "opacity": 0.3
+      },
+      "translucency": {
+        "enabled": false,
+        "value": 0.5
+      }
+    }
+  ],
+  "supported-platforms": {
+    "circles": [
+      "watchOS"
+    ],
+    "squares": "shared"
+  }
+}

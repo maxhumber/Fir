@@ -1,0 +1,12 @@
+#!/bin/sh
+set -e
+staged=$(git diff --cached --name-only --diff-filter=ACMR -- '*.swift')
+[ -z "$staged" ] && exit 0
+partial=$(git diff --name-only -- $staged)
+if [ -n "$partial" ]; then
+    echo "Partly staged, run make format first:"
+    echo "$partial"
+    exit 1
+fi
+xcrun swift-format format -i $staged
+git add -- $staged
