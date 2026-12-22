@@ -1,5 +1,3 @@
-<img src="Media/icon.png" align="right" width="72" alt="">
-
 # Fir
 
 An offline iPhone remote for [Govee Christmas String Lights 2S](https://ca.govee.com/products/christmas-string-lights-2) (H80C5, 300 bulbs). [Demo](Media/Fir.mp4)
